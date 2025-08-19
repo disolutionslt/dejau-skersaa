@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoVertu - Ihr Autopartner in Mannheim | Gebrauchtwagen Händler</title>
+    <meta name="description" content="AutoVertu - Ihr vertrauensvoller Autopartner in Mannheim. Hochwertige Gebrauchtwagen, professionelle Beratung und erstklassiger Service. Maybachstr. 14, 68169 Mannheim." />
+    <meta name="keywords" content="AutoVertu, Gebrauchtwagen, Mannheim, Autohandel, Fahrzeuge, Autoverkauf, Autokauf, Maybachstr" />
+    <meta name="author" content="AutoVertu" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Language-specific meta tags -->
+    <meta name="language" content="de" />
+    <meta name="alternate-language" content="el" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://autovertu.de/" />
+    <meta property="og:title" content="AutoVertu - Ihr Autopartner in Mannheim" />
+    <meta property="og:description" content="Hochwertige Gebrauchtwagen, professionelle Beratung und erstklassiger Service in Mannheim." />
+    <meta property="og:image" content="/lovable-uploads/9a9129a5-ec8d-41f3-8204-1a01fd9aec7b.png" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:locale:alternate" content="el_GR" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://autovertu.de/" />
+    <meta property="twitter:title" content="AutoVertu - Ihr Autopartner in Mannheim" />
+    <meta property="twitter:description" content="Hochwertige Gebrauchtwagen, professionelle Beratung und erstklassiger Service in Mannheim." />
+    <meta property="twitter:image" content="/lovable-uploads/9a9129a5-ec8d-41f3-8204-1a01fd9aec7b.png" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoDealer",
+      "name": "AutoVertu",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Maybachstr. 14",
+        "addressLocality": "Mannheim",
+        "postalCode": "68169",
+        "addressCountry": "DE"
+      },
+      "telephone": "+49 179 8067007",
+      "email": "info@autovertu.de",
+      "url": "https://autovertu.de",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "49.4875",
+        "longitude": "8.4769"
+      },
+      "openingHours": "Mo-Fr 09:00-18:00",
+      "priceRange": "$$"
+    }
+    </script>
+
+    <link rel="canonical" href="https://autovertu.de/" />
+    
+    <!-- Preload critical fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="/lovable-uploads/9a9129a5-ec8d-41f3-8204-1a01fd9aec7b.png" type="image/png">
+    <script type="module" crossorigin src="/assets/index-owdvQj89.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Djg6hFe2.css">
+    
+    <style>
+      .language-selector {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 1000;
+        background: white;
+        border: 2px solid #333;
+        border-radius: 8px;
+        padding: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      }
+      
+      .language-selector select {
+        padding: 8px 12px;
+        border: none;
+        border-radius: 4px;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        background: #f8f9fa;
+      }
+      
+      .language-selector select:focus {
+        outline: none;
+        box-shadow: 0 0 0 2px #007bff;
+      }
+      
+      .content {
+        padding: 80px 20px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        font-family: 'Inter', sans-serif;
+      }
+      
+      .language-content {
+        display: none;
+      }
+      
+      .language-content.active {
+        display: block;
+      }
+      
+      .hero-section {
+        text-align: center;
+        margin-bottom: 60px;
+      }
+      
+      .hero-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #1a1a1a;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.5rem;
+        color: #666;
+        margin-bottom: 30px;
+      }
+      
+      .cta-button {
+        display: inline-block;
+        padding: 15px 30px;
+        background: #007bff;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: background 0.3s ease;
+      }
+      
+      .cta-button:hover {
+        background: #0056b3;
+      }
+      
+      .info-section {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        margin-bottom: 60px;
+      }
+      
+      .info-card {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        text-align: center;
+      }
+      
+      .info-card h3 {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+        color: #1a1a1a;
+      }
+      
+      .info-card p {
+        color: #666;
+        line-height: 1.6;
+      }
+      
+      .contact-section {
+        background: #f8f9fa;
+        padding: 40px;
+        border-radius: 12px;
+        text-align: center;
+      }
+      
+      .contact-section h2 {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: #1a1a1a;
+      }
+      
+      .contact-info {
+        font-size: 1.2rem;
+        color: #666;
+        line-height: 1.8;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script>
+      (function(){
+        const STORAGE_KEY = 'langOverride';
+        const isGreek = () => localStorage.getItem(STORAGE_KEY) === 'EL';
+
+        const translations = new Map([
+          ['Auto verkaufen','Πώληση αυτοκινήτου'],
+          ['Sell your car','Πώληση αυτοκινήτου'],
+          ['Продать авто','Πώληση αυτοκινήτου'],
+          ['Gebrauchtwagen','Μεταχειρισμένα Αυτοκίνητα'],
+          ['Professionelle Beratung','Επαγγελματική Συμβουλευτική'],
+          ['Erstklassiger Service','Πρώτης Τάξεως Υπηρεσία'],
+          ['Kontakt','Επικοινωνία'],
+          ['Kontakt aufnehmen','Επικοινωνήστε μαζί μας'],
+          ['Adresse','Διεύθυνση'],
+          ['Telefon','Τηλέφωνο'],
+          ['E-Mail','E-mail'],
+          ['E-mail','E-mail'],
+          ['Öffnungszeiten','Ώρες Λειτουργίας'],
+          ['Über uns','Σχετικά με εμάς'],
+          ['Fahrzeuge','Οχήματα'],
+          ['Impressum','Αποτύπωμα'],
+          ['Datenschutz','Προστασία δεδομένων'],
+          ['Mehr erfahren','Μάθετε περισσότερα'],
+          ['Jetzt anfragen','Ζητήστε τώρα'],
+          ['Senden','Αποστολή'],
+          ['Nachricht','Μήνυμα'],
+          ['Preis','Τιμή'],
+          ['Marke','Μάρκα'],
+          ['Modell','Μοντέλο'],
+          ['Kilometerstand','Χιλιόμετρα'],
+          ['Baujahr','Έτος κατασκευής'],
+          ['Kraftstoff','Καύσιμο'],
+          ['Getriebe','Κιβώτιο']
+        ]);
+
+        // Extend translations for Ittlingen content and forms/FAQ
+        ;['Ihr vertrauensvoller Autopartner in Ittlingen',
+          'Ihr vertrauensvoller Autopartner in Itllingen'].forEach(src=>translations.set(src,'Ο αξιόπιστος συνεργάτης σας για αυτοκίνητα στο Ittlingen'));
+        translations.set('Faire Preise, professionelle Beratung und erstklassiger Service für Ihr Auto – direkt in Ittlingen.','Δίκαιες τιμές, επαγγελματική συμβουλευτική και υπηρεσίες πρώτης τάξεως για το αυτοκίνητό σας – απευθείας στο Ittlingen.');
+        translations.set('Auto anbieten','Προσφορά αυτοκινήτου');
+        translations.set('Über Automobil Center Ittlingen','Σχετικά με το Automobil Center Ittlingen');
+        translations.set('Über Automobil Center Itllingen','Σχετικά με το Automobil Center Itllingen');
+        translations.set('Automobil Center Ittlingen ist Ihr kompetenter Partner für den Ankauf von Kraftfahrzeugen in Ittlingen und Umgebung. Wir bieten faire Angebote und stehen Ihnen mit fachkundiger Beratung zur Seite.','Το Automobil Center Ittlingen είναι ο αξιόπιστος συνεργάτης σας για την αγορά οχημάτων στο Ittlingen και την ευρύτερη περιοχή. Προσφέρουμε δίκαιες προσφορές και εξειδικευμένη συμβουλευτική.');
+        translations.set('Automobil Center Itllingen ist Ihr kompetenter Partner für den Ankauf von Kraftfahrzeugen in Itllingen und Umgebung. Wir bieten faire Angebote und stehen Ihnen mit fachkundiger Beratung zur Seite.','Το Automobil Center Itllingen είναι ο αξιόπιστος συνεργάτης σας για την αγορά οχημάτων στο Itllingen και την ευρύτερη περιοχή. Προσφέρουμε δίκαιες προσφορές και εξειδικευμένη συμβουλευτική.');
+        translations.set('Kontaktformular','Φόρμα επικοινωνίας');
+        translations.set('Name','Όνομα');
+        translations.set('Nachricht senden','Αποστολή μηνύματος');
+        translations.set('Unser Standort','Η τοποθεσία μας');
+        translations.set('Wir kaufen Ihr Auto','Αγοράζουμε το αυτοκίνητό σας');
+        translations.set('Automobil Center Ittlingen kauft Ihr Fahrzeug schnell, sicher und zu einem fairen Preis. Füllen Sie das Formular aus und erhalten Sie ein unverbindliches Angebot!','Το Automobil Center Ittlingen αγοράζει το όχημά σας γρήγορα, με ασφάλεια και σε δίκαιη τιμή. Συμπληρώστε τη φόρμα και λάβετε μη δεσμευτική προσφορά!');
+        translations.set('Ihr Name *','Το όνομά σας *');
+        translations.set('Ihre E-Mail *','Το email σας *');
+        translations.set('Fahrzeugmarke und Modell *','Μάρκα και μοντέλο οχήματος *');
+        translations.set('Baujahr *','Έτος κατασκευής *');
+        translations.set('Kilometerstand *','Χιλιόμετρα *');
+        translations.set('Weitere Details oder Fragen (optional)','Περισσότερες λεπτομέρειες ή ερωτήσεις (προαιρετικό)');
+        translations.set('Nach dem Absenden können Sie das Angebot auch per WhatsApp senden.','Μετά την αποστολή μπορείτε να στείλετε την προσφορά και μέσω WhatsApp.');
+        translations.set('Kundenbewertungen','Αξιολογήσεις πελατών');
+        translations.set('Mehr Bewertungen auf Mobile.de','Περισσότερες αξιολογήσεις στο Mobile.de');
+        translations.set('Häufige Fragen (FAQ)','Συχνές ερωτήσεις (FAQ)');
+        translations.set('Wie läuft der Autoankauf ab?','Πώς γίνεται η αγορά αυτοκινήτου;');
+        translations.set('Sie füllen das Formular aus oder kontaktieren uns direkt. Wir melden uns mit einem Angebot. Nach Einigung erfolgt die Abholung und Bezahlung schnell und unkompliziert.','Συμπληρώνετε τη φόρμα ή επικοινωνείτε απευθείας μαζί μας. Σας απαντάμε με προσφορά. Μετά τη συμφωνία, γίνεται παραλαβή και πληρωμή γρήγορα και απλά.');
+        translations.set('Welche Fahrzeuge kaufen Sie an?','Ποια οχήματα αγοράζετε;');
+        translations.set('Wir kaufen alle Marken und Modelle, unabhängig von Alter, Zustand oder Laufleistung. Auch Unfallwagen oder Fahrzeuge mit Mängeln.','Αγοράζουμε όλες τις μάρκες και μοντέλα, ανεξαρτήτως ηλικίας, κατάστασης ή χιλιομέτρων. Επίσης αυτοκίνητα με ζημιές ή ελαττώματα.');
+        translations.set('Wie schnell bekomme ich ein Angebot?','Πόσο γρήγορα θα λάβω προσφορά;');
+        translations.set('In der Regel erhalten Sie innerhalb von 24 Stunden ein unverbindliches Angebot per E-Mail oder Telefon.','Συνήθως λαμβάνετε μη δεσμευτική προσφορά εντός 24 ωρών μέσω email ή τηλεφώνου.');
+        translations.set('Welche Unterlagen werden benötigt?','Ποια έγγραφα χρειάζονται;');
+        translations.set('Fahrzeugschein, Fahrzeugbrief, HU/AU-Bescheinigung (sofern vorhanden), alle Fahrzeugschlüssel und Serviceheft.','Άδεια κυκλοφορίας, άδεια ιδιοκτησίας, πιστοποιητικά ελέγχου (εφόσον υπάρχουν), όλα τα κλειδιά και βιβλίο service.');
+        translations.set('Wie läuft die Bezahlung ab?','Πώς γίνεται η πληρωμή;');
+        translations.set('Die Bezahlung erfolgt bei Fahrzeugübergabe – bar oder per Überweisung, ganz nach Wunsch.','Η πληρωμή γίνεται κατά την παράδοση του οχήματος – με μετρητά ή τραπεζική μεταφορά, όπως προτιμάτε.');
+        translations.set('Kann ich mein Auto auch ohne TÜV verkaufen?','Μπορώ να πουλήσω το αυτοκίνητό μου χωρίς TÜV;');
+        translations.set('Ja, wir kaufen auch Fahrzeuge ohne gültigen TÜV oder mit Mängeln.','Ναι, αγοράζουμε και οχήματα χωρίς έγκυρο TÜV ή με ελαττώματα.');
+        translations.set('Kontaktkarte','Κάρτα επικοινωνίας');
+        translations.set('QR Kontaktkarte','QR κάρτα επικοινωνίας');
+        translations.set('Unser Standort','Η τοποθεσία μας');
+        translations.set('E-Mail:','E-mail:');
+        translations.set('Telefon:','Τηλέφωνο:');
+        translations.set('Adresse:','Διεύθυνση:');
+        translations.set('Nachricht','Μήνυμα');
+        translations.set('Nachricht senden','Αποστολή μηνύματος');
+        translations.set('Fahrzeugfotos (JPG, PNG, PDF, max 5MB, bis zu 5 Dateien)','Φωτογραφίες οχήματος (JPG, PNG, PDF, έως 5MB, μέχρι 5 αρχεία)');
+        translations.set('Mehr Bewertungen','Περισσότερες αξιολογήσεις');
+        translations.set('Mobile.de','Mobile.de');
+        // Fallback word-level entries to avoid partial replacements like "Faire Τιμήe"
+        translations.set('Preise','τιμές');
+        translations.set('Preis','τιμή');
+
+        // Helpers
+        function escapeRegExp(str){
+          return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        }
+        function normalizeCityTypos(text){
+          // Always standardize to Ittlingen
+          return text.replace(/Itllingen/g, 'Ittlingen');
+        }
+        function replaceWithWordBoundaries(source, from, to){
+          try {
+            // Use unicode letter class for robust word boundaries
+            const pattern = new RegExp(`(^|[^\\p{L}])${escapeRegExp(from)}(?=$|[^\\p{L}])`, 'gu');
+            return source.replace(pattern, (m, p1)=> p1 + to);
+          } catch {
+            // Fallback simple replace if regex fails in older engines
+            return source.split(from).join(to);
+          }
+        }
+
+        function translateNodeText(node){
+          const text = node.nodeValue;
+          if (!text) return;
+          let updated = normalizeCityTypos(text);
+          // Exact match first
+          const trimmed = updated.trim();
+          if (trimmed && translations.has(trimmed)) {
+            const replacement = translations.get(trimmed);
+            updated = updated.replace(trimmed, replacement);
+          } else {
+            // Phrase-level replacements within the node
+            translations.forEach((to, from)=>{
+              if (!from || from.length < 2) return;
+              if (updated.includes(from)) {
+                updated = replaceWithWordBoundaries(updated, from, to);
+              }
+            });
+          }
+          if (updated !== text) node.nodeValue = updated;
+        }
+
+        function translateAttributes(root){
+          const elements = root.querySelectorAll ? root.querySelectorAll('*') : [];
+          elements.forEach(el => {
+            ['placeholder','title','aria-label','value','alt'].forEach(attr => {
+              const val = el.getAttribute && el.getAttribute(attr);
+              if (!val) return;
+              let newVal = normalizeCityTypos(val);
+              if (translations.has(val)) newVal = translations.get(val);
+              else translations.forEach((to, from)=>{ if (newVal.includes(from)) newVal = replaceWithWordBoundaries(newVal, from, to); });
+              if (newVal !== val) el.setAttribute(attr, newVal);
+            });
+          });
+        }
+
+        function walkAndTranslate(root){
+          const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+          const nodes = [];
+          while (walker.nextNode()) nodes.push(walker.currentNode);
+          nodes.forEach(translateNodeText);
+        }
+
+        function applyGreek(){
+          document.documentElement.setAttribute('lang','el');
+          walkAndTranslate(document.body);
+          translateAttributes(document);
+          markButtonActive(true);
+        }
+
+        function disableGreek(){
+          document.documentElement.setAttribute('lang','de');
+          markButtonActive(false);
+          location.reload();
+        }
+
+        const mo = new MutationObserver((mutations)=>{
+          if (!isGreek()) return;
+          for (const m of mutations) {
+            if (m.type === 'childList') {
+              m.addedNodes && m.addedNodes.forEach(n=>{
+                if (n.nodeType === Node.ELEMENT_NODE) { walkAndTranslate(n); translateAttributes(n); }
+                if (n.nodeType === Node.TEXT_NODE) translateNodeText(n);
+              });
+            } else if (m.type === 'characterData') {
+              translateNodeText(m.target);
+            }
+          }
+        });
+        const startObserver = () => {
+          if (document.body) {
+            mo.observe(document.body, {childList:true, subtree:true, characterData:true});
+          }
+        };
+
+        let elBtn = null;
+        function markButtonActive(active){
+          if (!elBtn) return;
+          if (active) {
+            elBtn.style.textDecoration = 'underline';
+            elBtn.style.opacity = '1';
+          } else {
+            elBtn.style.textDecoration = 'none';
+            elBtn.style.opacity = '0.8';
+          }
+        }
+
+        function findLangContainer(){
+          const nav = document.querySelector('header nav') || document.querySelector('nav');
+          if (!nav) return {container:null, sample:null};
+          const candidates = Array.from(nav.querySelectorAll('a,button,span,div'));
+          let sample = candidates.find(el => {
+            const t = (el.textContent || '').trim();
+            // Match exact or with separators (e.g., "DE |", "/ EN", etc.)
+            return /(^|\s|\W)(DE|EN|RU)(\W|\s|$)/.test(t);
+          }) || null;
+          // Fallback: place next to the buyout link which we know is inside the same nav
+          if (!sample) {
+            const buyout = nav.querySelector('a[href="#buyout"]');
+            if (buyout) sample = buyout;
+          }
+          const container = sample && sample.parentElement ? sample.parentElement : nav;
+          return {container, sample};
+        }
+
+        function getLanguageItems(){
+          const nav = document.querySelector('header nav') || document.querySelector('nav');
+          if (!nav) return [];
+          const items = Array.from(nav.querySelectorAll('a,button,span,div'))
+            .filter(el => /^(DE|EN|RU|EL)$/.test((el.textContent || '').trim()));
+          return items;
+        }
+
+        function styleLanguageItems(){
+          const nav = document.querySelector('header nav') || document.querySelector('nav');
+          if (!nav) return;
+          const items = getLanguageItems();
+          items.forEach(el => {
+            // Uniform look for all language items
+            el.style.display = 'inline-block';
+            el.style.marginLeft = '8px';
+            el.style.padding = '2px 8px';
+            el.style.border = '1px solid rgba(214,185,123,0.4)';
+            el.style.borderRadius = '6px';
+            el.style.background = 'transparent';
+            el.style.color = '#d6b97b';
+            el.style.fontFamily = 'Playfair Display, serif';
+            el.style.fontSize = '18px';
+            el.style.textDecoration = 'underline';
+            el.style.cursor = 'pointer';
+            el.style.opacity = '1';
+            if (!el.dataset.hoverBound) {
+              el.addEventListener('mouseenter', ()=>{ el.style.background = 'rgba(214,185,123,0.08)'; });
+              el.addEventListener('mouseleave', ()=>{ el.style.background = 'transparent'; });
+              el.dataset.hoverBound = '1';
+            }
+          });
+        }
+
+        function bindLanguageClicks(){
+          const items = getLanguageItems();
+          items.forEach(el => {
+            const code = (el.textContent || '').trim();
+            if (!/^(DE|EN|RU|EL)$/.test(code)) return;
+            if (el.dataset.clickBound) return;
+            el.addEventListener('click', (evt)=>{
+              evt.preventDefault();
+              evt.stopPropagation();
+              ensureAppLanguage(code);
+            });
+            el.dataset.clickBound = '1';
+          });
+        }
+
+        // --- TikTok next to WhatsApp ---
+        const TIKTOK_URL = 'https://www.tiktok.com/@automobilecenter2?_t=ZN-8z0H8F0oKNa&_r=1';
+        function buildTikTokIcon(size){
+          const s = String(size || 18);
+          return `<svg xmlns="http://www.w3.org/2000/svg" width="${s}" height="${s}" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+            <path d="M41 17.5c-5.7-.8-9.9-4.3-11.3-9.5H26v23.7c0 3.2-2.6 5.8-5.8 5.8S14.4 34.9 14.4 31.7s2.6-5.8 5.8-5.8c.5 0 1 .1 1.5.2V21c-.5-.1-1-.1-1.5-.1-6.3 0-11.5 5.1-11.5 11.4S13.9 43.8 20.2 43.8c6.3 0 11.5-5.1 11.5-11.4V20c2.8 2.4 6.2 3.9 10.1 4.2v-6.7z"/>
+          </svg>`;
+        }
+        function injectTikTokNearWhatsApp(){
+          // Prefer searching in header/nav first
+          const header = document.querySelector('header') || document;
+          const scopeNodes = header.querySelectorAll ? header.querySelectorAll('*') : document.querySelectorAll('*');
+          // Find WhatsApp controls by text, aria-label, href or class
+          const all = Array.from(scopeNodes);
+          const candidates = all.filter(el => {
+            const txt = (el.textContent || '').toLowerCase();
+            const aria = (el.getAttribute && (el.getAttribute('aria-label') || '') || '').toLowerCase();
+            const href = (el.getAttribute && el.getAttribute('href')) || '';
+            const cls = (el.className || '').toString().toLowerCase();
+            return /whatsapp/.test(txt) || /whatsapp/.test(aria) || /whatsapp|wa\.me|api\.whatsapp\.com/i.test(href || '') || /whats/.test(cls);
+          });
+
+          const createLink = (sample) => {
+            // Always insert as a SIBLING, not inside the WhatsApp button
+            const container = (sample && sample.parentElement) || document.querySelector('header nav') || document.querySelector('header');
+            if (!container) return;
+            if (container.querySelector && container.querySelector('[data-tiktok-injected="1"]')) return; // already injected here
+            const link = document.createElement('a');
+            link.href = TIKTOK_URL;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.setAttribute('aria-label','TikTok');
+            link.dataset.tiktokInjected = '1';
+            // Style as an inline adjacent icon
+            const cs = sample ? window.getComputedStyle(sample) : null;
+            link.className = '';
+            link.style.position = 'static';
+            link.style.marginLeft = '8px';
+            link.style.display = 'inline-flex';
+            link.style.alignItems = 'center';
+            link.style.gap = '6px';
+            link.style.color = (cs && cs.color) || '#d6b97b';
+            link.style.textDecoration = 'none';
+            link.innerHTML = `${buildTikTokIcon(18)}`;
+            if (sample && sample.nextSibling) container.insertBefore(link, sample.nextSibling); else container.appendChild(link);
+          };
+
+          if (candidates.length > 0) {
+            // Prefer WhatsApp button in header/nav, else pick the top-most one
+            const preferred = candidates.find(el => el.closest('header, nav, [role="navigation"]')) ||
+              candidates.slice().sort((a,b)=>{
+                try { return a.getBoundingClientRect().top - b.getBoundingClientRect().top; } catch { return 0; }
+              })[0];
+            if (preferred) createLink(preferred);
+          }
+        }
+
+        // Floating TikTok button near floating WhatsApp/chatbot
+        let tiktokFloating = null;
+        function findFixedWhatsAppButton(){
+          const all = Array.from(document.querySelectorAll('a,button,[role="button"],div'));
+          const cand = all.filter(el => {
+            const cs = window.getComputedStyle(el);
+            if (cs.position !== 'fixed') return false;
+            const txt = (el.textContent || '').toLowerCase();
+            const aria = (el.getAttribute && (el.getAttribute('aria-label') || '') || '').toLowerCase();
+            const href = (el.getAttribute && el.getAttribute('href')) || '';
+            const cls = (el.className || '').toString().toLowerCase();
+            return /whatsapp/.test(txt) || /whatsapp/.test(aria) || /whatsapp|wa\.me|api\.whatsapp\.com/i.test(href || '') || /whats/.test(cls);
+          });
+          if (cand.length === 0) return null;
+          // Choose the one closest to bottom-right corner
+          const vw = window.innerWidth, vh = window.innerHeight;
+          cand.sort((a,b)=>{
+            const ra = a.getBoundingClientRect();
+            const rb = b.getBoundingClientRect();
+            const da = (vh - ra.bottom) + (vw - ra.right);
+            const db = (vh - rb.bottom) + (vw - rb.right);
+            return da - db;
+          });
+          return cand[0];
+        }
+        function positionFloatingTikTok(){
+          if (!tiktokFloating) return;
+          const wa = findFixedWhatsAppButton();
+          const size = 48;
+          const gap = 12;
+          tiktokFloating.style.width = size + 'px';
+          tiktokFloating.style.height = size + 'px';
+          if (wa) {
+            const r = wa.getBoundingClientRect();
+            const top = Math.round(r.top + (r.height - size) / 2);
+            const left = Math.round(r.left - gap - size);
+            tiktokFloating.style.top = top + 'px';
+            tiktokFloating.style.left = left + 'px';
+            tiktokFloating.style.right = '';
+            tiktokFloating.style.bottom = '';
+          } else {
+            // Default position above common chatbot/whatsapp area
+            tiktokFloating.style.top = '';
+            tiktokFloating.style.left = '';
+            tiktokFloating.style.right = '20px';
+            tiktokFloating.style.bottom = '96px';
+          }
+        }
+        function ensureFloatingTikTokButton(){
+          if (!tiktokFloating) {
+            const a = document.createElement('a');
+            a.href = TIKTOK_URL;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.setAttribute('aria-label','TikTok');
+            a.innerHTML = `${buildTikTokIcon(24)}`;
+            a.style.position = 'fixed';
+            a.style.zIndex = '2147483647';
+            a.style.display = 'flex';
+            a.style.alignItems = 'center';
+            a.style.justifyContent = 'center';
+            a.style.background = 'rgba(14,31,23,0.9)';
+            a.style.color = '#d6b97b';
+            a.style.borderRadius = '50%';
+            a.style.boxShadow = '0 8px 24px rgba(0,0,0,0.35)';
+            a.style.cursor = 'pointer';
+            document.body.appendChild(a);
+            tiktokFloating = a;
+            window.addEventListener('scroll', positionFloatingTikTok);
+            window.addEventListener('resize', positionFloatingTikTok);
+          }
+          positionFloatingTikTok();
+        }
+
+
+        // Language menu (globe icon + dropdown DE/EN/RU/EL)
+        let trigBtn = null;
+        let menuWrap = null;
+        function clickNavLanguage(code){
+          const nav = document.querySelector('header nav') || document.querySelector('nav');
+          if (!nav) return false;
+          // 1) Try select dropdowns
+          const selects = Array.from(nav.querySelectorAll('select'));
+          for (const sel of selects){
+            const hasOption = Array.from(sel.options).some(o => (o.value||'').trim()===code || (o.textContent||'').trim()===code);
+            if (hasOption){
+              sel.value = code;
+              sel.dispatchEvent(new Event('input', {bubbles:true}));
+              sel.dispatchEvent(new Event('change', {bubbles:true}));
+              return true;
+            }
+          }
+          // 2) Try clickable items (ignore our injected EL)
+          const items = Array.from(nav.querySelectorAll('a,button,span,div,li'));
+          const target = items.find(el => {
+            if (el.dataset && el.dataset.elInjected === '1') return false;
+            const t = (el.textContent || '').trim();
+            return new RegExp(`(^|\\s|\\W)${code}(\\W|\\s|$)`).test(t);
+          });
+          if (target) { target.click(); return true; }
+          return false;
+        }
+
+        function ensureAppLanguage(code){
+          if (code === 'EL') {
+            localStorage.setItem(STORAGE_KEY, 'EL');
+            applyGreek();
+            return;
+          }
+          localStorage.removeItem(STORAGE_KEY);
+          markButtonActive(false);
+          document.documentElement.setAttribute('lang', code.toLowerCase());
+          if (clickNavLanguage(code)) return;
+          // Retry for late-mounted nav
+          localStorage.setItem('desiredAppLang', code);
+          let tries = 0;
+          const id = setInterval(()=>{
+            tries++;
+            if (clickNavLanguage(code)) { clearInterval(id); localStorage.removeItem('desiredAppLang'); }
+            if (tries > 60) { clearInterval(id); }
+          }, 250);
+        }
+
+        function buildMenuItem(label, onSelect){
+          const item = document.createElement('button');
+          item.type = 'button';
+          item.textContent = label;
+          item.style.display = 'block';
+          item.style.width = '100%';
+          item.style.textAlign = 'left';
+          item.style.padding = '8px 12px';
+          item.style.background = 'transparent';
+          item.style.border = 'none';
+          item.style.color = '#d6b97b';
+          item.style.cursor = 'pointer';
+          item.style.fontFamily = 'Inter, system-ui, sans-serif';
+          item.style.fontSize = '14px';
+          item.addEventListener('click', ()=>{ onSelect(); hideMenu(); });
+          item.addEventListener('mouseenter', ()=>{ item.style.background = 'rgba(214,185,123,0.1)'; });
+          item.addEventListener('mouseleave', ()=>{ item.style.background = 'transparent'; });
+          return item;
+        }
+
+        function showMenu(){
+          if (menuWrap) { menuWrap.style.display = 'block'; return; }
+          menuWrap = document.createElement('div');
+          menuWrap.style.position = 'fixed';
+          menuWrap.style.top = '48px';
+          menuWrap.style.right = '12px';
+          menuWrap.style.zIndex = '2147483647';
+          menuWrap.style.background = 'rgba(14,31,23,0.98)';
+          menuWrap.style.border = '1px solid rgba(214,185,123,0.4)';
+          menuWrap.style.borderRadius = '8px';
+          menuWrap.style.minWidth = '140px';
+          menuWrap.style.boxShadow = '0 10px 24px rgba(0,0,0,0.35)';
+          menuWrap.style.padding = '6px';
+
+          menuWrap.appendChild(buildMenuItem('DE', ()=>ensureAppLanguage('DE')));
+          menuWrap.appendChild(buildMenuItem('EN', ()=>ensureAppLanguage('EN')));
+          menuWrap.appendChild(buildMenuItem('RU', ()=>ensureAppLanguage('RU')));
+          menuWrap.appendChild(buildMenuItem('EL', ()=>ensureAppLanguage('EL')));
+
+          document.body.appendChild(menuWrap);
+        }
+
+        function hideMenu(){ if (menuWrap) menuWrap.style.display = 'none'; }
+
+        function createLanguageMenu(){
+          if (trigBtn) return;
+          const wrap = document.createElement('div');
+          wrap.style.position = 'fixed';
+          wrap.style.top = '12px';
+          wrap.style.right = '12px';
+          wrap.style.zIndex = '2147483647';
+          wrap.style.background = 'rgba(14,31,23,0.9)';
+          wrap.style.border = '1px solid rgba(214,185,123,0.4)';
+          wrap.style.borderRadius = '9999px';
+          wrap.style.padding = '8px';
+          wrap.style.backdropFilter = 'blur(2px)';
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-label','Choose language');
+          btn.style.display = 'flex';
+          btn.style.alignItems = 'center';
+          btn.style.justifyContent = 'center';
+          btn.style.width = '36px';
+          btn.style.height = '36px';
+          btn.style.borderRadius = '50%';
+          btn.style.background = 'transparent';
+          btn.style.border = 'none';
+          btn.style.cursor = 'pointer';
+          btn.style.color = '#d6b97b';
+          btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>';
+          btn.addEventListener('click', (e)=>{
+            e.stopPropagation();
+            if (!menuWrap || menuWrap.style.display === 'none') showMenu(); else hideMenu();
+          });
+
+          document.addEventListener('click', (e)=>{
+            if (!menuWrap) return;
+            const target = e.target;
+            if (target !== btn && !menuWrap.contains(target)) hideMenu();
+          });
+
+          wrap.appendChild(btn);
+          document.body.appendChild(wrap);
+          trigBtn = btn;
+          markButtonActive(isGreek());
+        }
+
+        function injectGreekButton(){
+          if (elBtn && elBtn.isConnected) return;
+          if (elBtn && !elBtn.isConnected) elBtn = null;
+          const {container, sample} = findLangContainer();
+          if (!container) { return; }
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = 'EL';
+          btn.setAttribute('aria-label', 'Ελληνικά');
+          btn.dataset.elInjected = '1';
+          // Try to visually match existing language items
+          if (sample){
+            const cs = window.getComputedStyle(sample);
+            const candidateClass = (sample.className || '').toString();
+            // Avoid copying classes that might hide the element
+            if (!/(hidden|sr-only|opacity-0)/.test(candidateClass)) {
+              btn.className = candidateClass;
+            }
+            btn.style.fontSize = cs.fontSize;
+            btn.style.fontFamily = cs.fontFamily;
+            btn.style.color = cs.color;
+            btn.style.background = 'transparent';
+            btn.style.border = 'none';
+            btn.style.display = 'inline-block';
+          } else {
+            btn.style.cursor = 'pointer';
+            btn.style.background = 'transparent';
+            btn.style.border = 'none';
+            btn.style.color = '#d6b97b';
+            btn.style.fontFamily = 'Playfair Display, serif';
+            btn.style.fontSize = '18px';
+            btn.style.opacity = '0.8';
+            btn.style.transition = 'opacity 200ms';
+            btn.onmouseenter = () => btn.style.opacity = '1';
+            btn.onmouseleave = () => btn.style.opacity = isGreek() ? '1' : '0.8';
+          }
+          btn.addEventListener('click', ()=>{
+            if (isGreek()) {
+              localStorage.removeItem(STORAGE_KEY);
+              disableGreek();
+            } else {
+              localStorage.setItem(STORAGE_KEY, 'EL');
+              applyGreek();
+            }
+          });
+          if (sample && sample.nextSibling) {
+            container.insertBefore(btn, sample.nextSibling);
+          } else {
+            container.appendChild(btn);
+          }
+          elBtn = btn;
+          markButtonActive(isGreek());
+          styleLanguageItems();
+          bindLanguageClicks();
+        }
+
+        document.addEventListener('DOMContentLoaded', ()=>{
+          startObserver();
+          // Insert EL into the existing DE/EN/RU block and unify colors
+          injectGreekButton();
+          styleLanguageItems();
+          bindLanguageClicks();
+          let attempts = 0;
+          const pollId = setInterval(()=>{
+            attempts++;
+            injectGreekButton();
+            styleLanguageItems();
+            bindLanguageClicks();
+            if (attempts > 60) clearInterval(pollId);
+          }, 250);
+          const reinject = new MutationObserver(()=>{
+            // If a desired language was set for DE/EN/RU before nav mounted, try switching
+            const desired = localStorage.getItem('desiredAppLang');
+            if (desired && clickNavLanguage(desired)) localStorage.removeItem('desiredAppLang');
+            styleLanguageItems();
+            bindLanguageClicks();
+            injectTikTokNearWhatsApp();
+          });
+          reinject.observe(document.documentElement, {childList:true, subtree:true});
+          if (isGreek()) {
+            setTimeout(applyGreek, 200);
+            setTimeout(applyGreek, 800);
+            setTimeout(applyGreek, 1600);
+          }
+          // Initial TikTok injection
+          setTimeout(injectTikTokNearWhatsApp, 200);
+          setTimeout(injectTikTokNearWhatsApp, 1200);
+          // Ensure floating TikTok button as requested
+          setTimeout(ensureFloatingTikTokButton, 250);
+          setTimeout(ensureFloatingTikTokButton, 1200);
+          // Poll a bit to ensure it appears next to WhatsApp when it mounts later
+          let ttTries = 0;
+          const ttPoll = setInterval(()=>{
+            injectTikTokNearWhatsApp();
+            ensureFloatingTikTokButton();
+            ttTries++;
+            if (ttTries > 40) clearInterval(ttPoll);
+          }, 250);
+          // No header-only injection; only next to WhatsApp as requested
+        });
+      })();
+    </script>
+  </body>
+</html>
